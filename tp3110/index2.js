@@ -16,3 +16,4 @@ console.log(`rue=${personne1.adresse.rue}`);//rue=rue Tanger
 
 let {adresse:{rue:rue1}}=personne1;
 console.log(`rue=${rue1}`);//rue=rue Tanger
+
